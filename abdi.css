@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header_section nav ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 30px; 
+}
+.header_section nav ul li a{
+border-bottom: 30px;
+text-decoration: none;
+}
+.hero_section div div span{
+color: rgb(101, 101, 172);
+}
+.hero_section div div div{
+justify-content: space-between;
+display: flex;
+}
+.hero_section div div div img{
+width: 200px;
+height: 200px;
+border-radius: 50%;
+}
+.hero_section div div div p{
+border-bottom: 400px;
+}
+.hero_section div  div h2{
+    display: flex;
+    justify-content: center;
+}
+.hero_section  div div{
+    display: flex
+    justify-content: space-between;
+}
+.project div h2{
+    text-align: center;
+}
